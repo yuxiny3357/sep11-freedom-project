@@ -1,8 +1,8 @@
 # Tool Learning Log
 
-## Tool: **Math.js**
+## Tool: Math.js
 
-## Project: **Money plannet **
+## Project: Money plannet
 
 ---
 
@@ -22,8 +22,14 @@ Math.ceil(4.1) rounds a number up.
 Math.sqrt(25) finds the square root of a number.
 Math.random() generates a random number between 0 and 1.
 ```
-What I learned:
+### What I learned:
 I learned how to use math functions in JavaScript to make calculations easier.
+
+### 11/3/26
+I experimented with Math.js by testing different mathematical expressions and changing values to see how the results would change. I tried using functions such as addition, subtraction, multiplication, and division. I also tested JavaScript code snippets to understand how the tool processes calculations.
+
+
+I changed the numbers and operators to test different results. This helped me understand how JavaScript can be used to solve math problems and perform calculations.
 
 <!-- 
 * Links you used today (websites, videos, etc)
