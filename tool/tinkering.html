@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- <link href="style.css" rel="stylesheet" type="text/css" /> -->
+   <style>
+   </style>
+        
+</head>
+<body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/15.2.0/math.js"></script>
+<!-- <script src="script.js"></script> -->
+
+<script>     
+var a = 1;
+var b = -5;
+var c = 6;
+
+// Calculate the discriminant
+var discriminant = math.pow(b, 2) - (4 * a * c);
+
+// Calculate both answers
+var answer1 = (-b + math.sqrt(discriminant)) / (2 * a);
+var answer2 = (-b - math.sqrt(discriminant)) / (2 * a);
+
+// Display answers in the console
+ console.log("First answer: " + answer1);
+ console.log("Second answer: " + answer2);
+
+</script>
+</html>

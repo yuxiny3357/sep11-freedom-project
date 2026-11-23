@@ -31,7 +31,20 @@ I experimented with Math.js by testing different mathematical expressions and ch
 
 I changed the numbers and operators to test different results. This helped me understand how JavaScript can be used to solve math problems and perform calculations.
 
-<!-- 
+
+11/22/26
+Topic: Quadratic Equations using Math.js
+
+* Tried: I explored how Math.js can solve quadratic equations using the quadratic formula.
+* Made: I made a program that calculates two possible answers using square roots and multiplication.
+
+What I learned:
+
+* math.pow() calculates exponents.
+* math.sqrt() finds square roots.
+* Changing the values gives different solutions.
+* The program finds both answers automatically.
+<!--
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
 * Challenges, a-ha moments, etc
