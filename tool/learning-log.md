@@ -45,7 +45,39 @@ What I learned:
 * Changing the values gives different solutions.
 * The program finds both answers automatically.
 
+<<<<<<< HEAD
 ###11/23/26 
+=======
+### 11/29/26
+
+I wanted to learn how programming can calculate statistical values instead of having to solve everything manually.
+
+#### My goals were to learn how to:
+
+* Calculate the mean (average) of a dataset.
+* Find the median (middle value).
+* Identify the mode (most frequent value).
+* Calculate the range.
+* Find the standard deviation.
+* Use Math.js functions to analyze data.
+
+## Function	Purpose
+math.mean()	Calculates the average
+math.median()	Finds the middle value
+math.mode()	Finds the most frequent value
+math.max()	Finds the largest value
+math.min()	Finds the smallest value
+math.std()	Calculates standard deviation
+
+
+## What I learn
+* I learned how to use Math.js to make statistical calculations.
+* I learned that the mean is the average of a dataset.
+* I learned that the median is the middle value when numbers are organized.
+* I learned that the mode shows the number that appears most often.
+* I learned how standard deviation measures how spread out numbers are.
+* I learned that arrays can store datasets and be analyzed using mathematical functions.
+>>>>>>> d5307680b98cdc0083d803a324db29a9ae2496e3
 
 
 <!--
