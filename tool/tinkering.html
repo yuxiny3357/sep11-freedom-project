@@ -32,5 +32,24 @@ var answer2 = (-b - math.sqrt(discriminant)) / (2 * a);
  console.log("First answer: " + answer1);
  console.log("Second answer: " + answer2);
 
+    var scores = [78, 85, 90, 85, 92, 76, 88, 95, 85, 91];
+// Calculate statistics
+var average = math.mean(scores);
+var median = math.median(scores);
+var mode = math.mode(scores);
+var highest = math.max(scores);
+var lowest = math.min(scores);
+var range = highest - lowest;
+var deviation = math.std(scores);
+// Display results in console
+console.log("Scores:", scores);
+console.log("Average:", average);
+console.log("Median:", median);
+console.log("Mode:", mode);
+console.log("Highest score:", highest);
+console.log("Lowest score:", lowest);
+console.log("Range:", range);
+console.log("Standard deviation:", deviation);
+
 </script>
 </html>
