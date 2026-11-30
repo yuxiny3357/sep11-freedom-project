@@ -44,6 +44,10 @@ What I learned:
 * math.sqrt() finds square roots.
 * Changing the values gives different solutions.
 * The program finds both answers automatically.
+
+###11/23/26 
+
+
 <!--
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
