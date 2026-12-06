@@ -77,6 +77,46 @@ math.std()	Calculates standard deviation
 * I learned that arrays can store datasets and be analyzed using mathematical functions.
 
 
+### 12/6/26
+
+ I explored compound interest and exponential growth using Math.js. Compound interest is when interest is added to the original amount of money, allowing future interest to be calculated on both the original amount and previously earned interest.
+
+I wanted to understand how money grows over time and how changing the interest rate or number of years affects the final amount.
+
+
+* FV: Final amount of money.
+* PV: Original amount (principal).
+* r: Annual interest rate in decimal form.
+* n: Number of years.
+
+## My main goals were to:
+
+* Understand how compound interest works.
+* Learn how exponential growth affects money over time.
+* Use Math.js to calculate compound interest.
+* Experiment with different interest rates.
+* Understand how the math.pow() function works.
+* Compare the original amount with the final amount.
+
+## Math.js Functions I Explore 
+
+* math.pow()	Calculates powers and exponents
+* math.multiply()	Multiplies values
+* math.add()	Adds values
+* math.round()	Rounds numbers
+* math.divide()	Divides values
+
+I experimented with changing different variables in my program to see how they affected the final amount.
+
+Some experiments I tried:
+
+* Increasing the interest rate from 5% to 10%.
+* Changing the starting amount from $1,000 to $5,000.
+* Increasing the time period from 10 years to 20 years.
+* Comparing how much interest was earned with different values.
+
+I noticed that increasing the interest rate or the number of years caused the final amount to grow faster.
+
 
 <!--
 * Links you used today (websites, videos, etc)
