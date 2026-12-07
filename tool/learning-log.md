@@ -45,9 +45,9 @@ What I learned:
 * Changing the values gives different solutions.
 * The program finds both answers automatically.
 
-<<<<<<< HEAD
+
 ###11/23/26 
-=======
+
 ### 11/29/26
 
 I wanted to learn how programming can calculate statistical values instead of having to solve everything manually.
@@ -77,7 +77,7 @@ math.std()	Calculates standard deviation
 * I learned that the mode shows the number that appears most often.
 * I learned how standard deviation measures how spread out numbers are.
 * I learned that arrays can store datasets and be analyzed using mathematical functions.
->>>>>>> d5307680b98cdc0083d803a324db29a9ae2496e3
+
 
 
 <!--
