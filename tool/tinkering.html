@@ -51,5 +51,40 @@ console.log("Lowest score:", lowest);
 console.log("Range:", range);
 console.log("Standard deviation:", deviation);
 
+    
+// Compound Interest Calculator
+
+// Starting values
+var principal = 1000;
+var rate = 0.05;
+var years = 10;
+
+// Calculate compound interest
+var growth = math.pow(1 + rate, years);
+
+var finalAmount = principal * growth;
+
+// Calculate interest earned
+var interestEarned = finalAmount - principal;
+
+// Round money to 2 decimal places
+finalAmount = math.round(finalAmount * 100) / 100;
+interestEarned = math.round(interestEarned * 100) / 100;
+
+// Display results in console
+console.log("===== COMPOUND INTEREST CALCULATOR =====");
+
+console.log("Starting Amount: $" + principal);
+console.log("Interest Rate: " + (rate * 100) + "%");
+console.log("Time Period: " + years + " years");
+
+console.log("----------------------------------------");
+
+console.log("Final Amount: $" + finalAmount);
+console.log("Total Interest Earned: $" + interestEarned);
+
+console.log("========================================");
+
+
 </script>
 </html>
