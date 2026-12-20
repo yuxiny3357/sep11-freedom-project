@@ -1,5 +1,5 @@
 # Entry 2
-##### 12/19/20
+##### 12/19/26
 
 ## Defining the Problem
 
@@ -7,7 +7,7 @@ For my Freedom Project, I plan to create a money saving app that helps people ma
 
 ## How I Started Exploring the Problem
 
-To better understand how I could make my app work, I started experimenting with Math.js and JavaScript. I looked through the [Math.js documentation](https://mathjs.org/docs/), watched tutorials, and practiced different calculations in my IDE. I started with basic math operations like addition, subtraction, multiplication, and division. I also experimented with finding the mean, median, and average of different sets of numbers. This helped me understand how I could use mathematical calculations to organize financial information and how they could be useful in my app.
+To better understand how I could make my app work, I started experimenting with Math.js and JavaScript. I looked through the [Math.js documentation](https://mathjs.org/docs/), watched tutorials like of [how to use math.js for median](https://share.google/oqiuBDTJ9kTCz1RyM) , and practiced different calculations in my IDE. I started with basic math operations like addition, subtraction, multiplication, and division. I also experimented with finding the mean, median, and average of different sets of numbers. This helped me understand how I could use mathematical calculations to organize financial information and how they could be useful in my app.
 
 ### What I Have Learned
 
